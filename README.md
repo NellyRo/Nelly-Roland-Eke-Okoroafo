@@ -5,8 +5,8 @@
 MSc Epidemiologist specialising in **Real-World Evidence (RWE)**, **Clinical AI & NLP**, **Causal Inference** and **Spatial Epidemiology**. I build reproducible, containerised analytical pipelines that bring clinical domain expertise together with modern machine learning and healthcare data standards (**OMOP CDM**, **HL7 FHIR**).
 
 - **Location:** Lagos, Nigeria (UTC+1, with working-hour overlap with UK/EU and US East Coast mornings)
-- **Core stack:** Python (`PyTorch`, `Hugging Face`, `LightGBM`, `PyMC`, `lifelines`, `GeoPandas`, `Streamlit`) · R (`tidyverse`, `survival`) · SQL · Docker · Git
-- **Clinical & health standards:** OMOP CDM · HL7 FHIR R4 · ICD-10 · SNOMED CT · Target Trial Emulation
+- **Core stack:** Python (`PyTorch`, `Hugging Face`, `LightGBM`, `PyMC`, `lifelines`, `GeoPandas`, `Streamlit`) · R (`tidyverse`, `survival`, `survey`) · SQL (`DuckDB`) · Docker · Git
+- **Clinical & health standards:** OMOP CDM · HL7 FHIR R4 · ICD-10 · SNOMED CT · Target Trial Emulation (TARGET)
 
 ---
 
@@ -21,10 +21,11 @@ MSc Epidemiologist specialising in **Real-World Evidence (RWE)**, **Clinical AI 
 
 ---
 
-### Global Public Health & Spatial Epidemiology Repositories
+### Population Health, Spatial & Surveillance Epidemiology Repositories
 
 | Repository | Focus Area | Core Methodology & Engineering |
 | :--- | :--- | :--- |
+| **[NHANES Diabetes & Mortality Survival Analysis](https://github.com/NellyRo/nhanes-diabetes-mortality-survival)** | Chronic Disease Epidemiology · SQL + R | Cohort built in SQL (DuckDB) from 10 NHANES cycles linked to death records, survey-weighted Cox models (`survey`, `survival`), competing risks (Aalen-Johansen, Fine-Gray), HbA1c splines, sensitivity analyses, `testthat` and `renv` |
 | **[Nigeria Bayesian Spatial Epidemiology](https://github.com/NellyRo/nigeria-bayesian-spatial-epi)** | Subnational Disease Mapping · Policy | Queen contiguity across 37 Admin-1 units, Moran's I & LISA hotspots, PyMC BYM2 hierarchical spatial smoothing, exceedance probabilities, interactive Streamlit prioritisation dashboard |
 | **[Nigeria Outbreak Surveillance ML](https://github.com/NellyRo/nigeria-epidemic-surveillance-ml)** | Infectious Disease Early Warning | WHO GHO and HDX surveillance data, seasonal harmonic features, Farrington-style quasi-Poisson thresholds vs gradient-boosted forecasting, temporal validation |
 
@@ -34,7 +35,7 @@ MSc Epidemiologist specialising in **Real-World Evidence (RWE)**, **Clinical AI 
 
 Every repository in this portfolio is structured for auditability and reproducibility:
 
-- **Leakage-aware design:** patient-level (`subject_id`) and chronological train/validation splits where relevant, enforced with automated `pytest` assertions.
+- **Leakage-aware design:** patient-level (`subject_id`) and chronological train/validation splits where relevant, enforced with automated `pytest` and `testthat` assertions.
 - **Reproducible environments:** pinned dependencies, SHA-256 verification of upstream datasets, and end-to-end `Dockerfile` execution.
 - **Interpretable, honest results:** covariate balance diagnostics (Love plots), calibration metrics and uncertainty quantification alongside predictive performance, with limitations stated plainly.
 
