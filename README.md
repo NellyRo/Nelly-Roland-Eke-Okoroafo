@@ -2,11 +2,11 @@
 
 ### Quantitative Epidemiologist and Healthcare Data Scientist
 
-MSc Epidemiologist specialising in **Real-World Evidence (RWE)**, **Clinical AI & NLP**, **Causal Inference** and **Spatial Epidemiology**. I build reproducible, containerised analytical pipelines that bring clinical domain expertise together with modern machine learning and healthcare data standards (**OMOP CDM**, **HL7 FHIR**).
+MSc Epidemiologist specialising in **Real-World Evidence (RWE)**, **Clinical AI & NLP**, **Causal Inference**, **Pharmacovigilance** and **Spatial Epidemiology**. I build reproducible, containerised analytical pipelines that bring clinical domain expertise together with modern machine learning and healthcare data standards (**OMOP CDM**, **HL7 FHIR**).
 
 - **Location:** Lagos, Nigeria (UTC+1, with working-hour overlap with UK/EU and US East Coast mornings)
 - **Core stack:** Python (`PyTorch`, `Hugging Face`, `LightGBM`, `PyMC`, `lifelines`, `GeoPandas`, `Streamlit`) · R (`tidyverse`, `survival`, `survey`) · SQL (`DuckDB`) · Docker · Git
-- **Clinical & health standards:** OMOP CDM · HL7 FHIR R4 · ICD-10 · SNOMED CT · Target Trial Emulation (TARGET)
+- **Clinical & health standards:** OMOP CDM · HL7 FHIR R4 · ICD-10 · SNOMED CT · RxNorm · MedDRA · Target Trial Emulation (TARGET)
 
 ---
 
@@ -16,6 +16,7 @@ MSc Epidemiologist specialising in **Real-World Evidence (RWE)**, **Clinical AI 
 | :--- | :--- | :--- |
 | **[Synthea HL7 FHIR Clinical NLP](https://github.com/NellyRo/synthea-fhir-clinical-nlp)** | HL7 FHIR R4 · Unstructured Notes | Base64 `DocumentReference` parsing, biomedical NER extraction, TF-IDF vs `Bio_ClinicalBERT` phenotype classification with diagnosis masking, SHA-256 data pinning |
 | **[OMOP Target Trial Emulation](https://github.com/NellyRo/omop-target-trial-emulation)** | OMOP CDM · Pharmacoepidemiology | Time-zero (`t0`) alignment to prevent immortal-time bias, new-user design, stabilised IPTW and overlap weights, doubly robust (AIPW) ATE, weighted Kaplan-Meier/Cox models, E-value sensitivity analysis |
+| **[FAERS Drug Safety Signal Detection](https://github.com/NellyRo/faers-drug-safety-signals)** | Pharmacovigilance · FAERS · RxNorm · MedDRA | SQL (DuckDB) case deduplication and RxNorm normalisation of 2.9M FDA reports, PRR/ROR/BCPNN/EBGM (MGPS validated against openEBGM), benchmark on the OMOP reference set, GLP-1 receptor agonist case study |
 | **[MIMIC-IV ICU Risk Stratification](https://github.com/NellyRo/clinical-ehr-risk-model)** | Critical Care EHR · ICD-10 | Leakage-free 24h cohort engineering, informative clinical missingness indicators, LightGBM vs logistic regression, patient-grouped CV, PR-AUC & Brier calibration |
 | **[ClinicalTrials.gov RAG Matcher](https://github.com/NellyRo/clinical-trial-rag-matcher)** | Clinical Trials · Retrieval-Augmented Matching | Dense biomedical retrieval (FAISS) combined with deterministic inclusion/exclusion guardrails (age, sex, negated criteria), annotated benchmark |
 
