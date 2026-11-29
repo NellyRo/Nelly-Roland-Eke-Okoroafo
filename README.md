@@ -1,38 +1,43 @@
-# Nelly Eke Okoroafo
+# Hi, I'm Nelly Eke Okoroafo — Quantitative Epidemiologist & Healthcare Data Scientist
 
-**MSc Epidemiologist & Healthcare Data Scientist**<br>
-Skilled in Python · R · SQL · OMOP CDM · HL7 FHIR · Clinical NLP · Causal Inference · Bayesian Spatial Modeling
+MSc Epidemiologist specialising in **Real-World Evidence (RWE)**, **Clinical AI & NLP**, **Causal Inference** and **Spatial Epidemiology**. I build reproducible, containerised analytical pipelines that bring clinical domain expertise together with modern machine learning and healthcare data standards (**OMOP CDM**, **HL7 FHIR**).
 
-I build reproducible, tested health-data pipelines on real public datasets, from EHR risk models and clinical NLP to causal inference and Bayesian spatial epidemiology. I report results honestly, including their limits.
+- **Location:** Lagos, Nigeria (UTC+1, with working-hour overlap with UK/EU and US East Coast mornings)
+- **Core stack:** Python (`PyTorch`, `Hugging Face`, `LightGBM`, `PyMC`, `lifelines`, `GeoPandas`, `Streamlit`) · R (`tidyverse`, `survival`) · SQL · Docker · Git
+- **Clinical & health standards:** OMOP CDM · HL7 FHIR R4 · ICD-10 · SNOMED CT · Target Trial Emulation
 
-## Featured projects
+---
 
-| Project | What it does | Key methods |
-|---|---|---|
-| [synthea-fhir-clinical-nlp](https://github.com/NellyRo/synthea-fhir-clinical-nlp) | Clinical NLP on HL7 FHIR R4 records: entity extraction vs the structured record, and cardiometabolic phenotyping from note text | FHIR parsing, biomedical NER, TF-IDF and Bio_ClinicalBERT, diagnosis masking |
-| [omop-target-trial-emulation](https://github.com/NellyRo/omop-target-trial-emulation) | Target trial emulation of early ICU anticoagulation on the MIMIC-IV OMOP demo | OMOP CDM, new-user design, IPTW, AIPW, overlap weights, survival analysis, E-values |
-| [clinical-ehr-risk-model](https://github.com/NellyRo/clinical-ehr-risk-model) | ICU mortality and prolonged-stay prediction from first-24h EHR data (MIMIC-IV) | Leakage-safe cohort design, LightGBM vs logistic regression, grouped CV, calibration |
-| [clinical-trial-rag-matcher](https://github.com/NellyRo/clinical-trial-rag-matcher) | Patient-to-trial matching on real ClinicalTrials.gov eligibility criteria | Sentence embeddings, FAISS retrieval, eligibility guardrails, annotated benchmark |
-| [nigeria-bayesian-spatial-epi](https://github.com/NellyRo/nigeria-bayesian-spatial-epi) | Bayesian small-area estimation of child health risk across Nigeria's 36 states + FCT, with an interactive dashboard | Moran's I, LISA, BYM2 in PyMC, exceedance probabilities, Streamlit |
-| [nigeria-epidemic-surveillance-ml](https://github.com/NellyRo/nigeria-epidemic-surveillance-ml) | Cholera outbreak detection and forecasting in Nigeria | Farrington-flexible baseline, Ridge and gradient boosting, temporal validation, simulation |
+### Featured Clinical AI & Real-World Evidence Repositories
 
-## Core stack
+| Repository | Domain & Standards | Core Methodology & Engineering |
+| :--- | :--- | :--- |
+| **[Synthea HL7 FHIR Clinical NLP](https://github.com/NellyRo/synthea-fhir-clinical-nlp)** | HL7 FHIR R4 · Unstructured Notes | Base64 `DocumentReference` parsing, biomedical NER extraction, TF-IDF vs `Bio_ClinicalBERT` phenotype classification with diagnosis masking, SHA-256 data pinning |
+| **[OMOP Target Trial Emulation](https://github.com/NellyRo/omop-target-trial-emulation)** | OMOP CDM · Pharmacoepidemiology | Time-zero (`t0`) alignment to prevent immortal-time bias, new-user design, stabilised IPTW and overlap weights, doubly robust (AIPW) ATE, weighted Kaplan-Meier/Cox models, E-value sensitivity analysis |
+| **[MIMIC-IV ICU Risk Stratification](https://github.com/NellyRo/clinical-ehr-risk-model)** | Critical Care EHR · ICD-10 | Leakage-free 24h cohort engineering, informative clinical missingness indicators, LightGBM vs logistic regression, patient-grouped CV, PR-AUC & Brier calibration |
+| **[ClinicalTrials.gov RAG Matcher](https://github.com/NellyRo/clinical-trial-rag-matcher)** | Clinical Trials · Retrieval-Augmented Matching | Dense biomedical retrieval (FAISS) combined with deterministic inclusion/exclusion guardrails (age, sex, negated criteria), annotated benchmark |
 
-| Area | Tools and methods |
-|---|---|
-| **Languages** | Python, R, SQL |
-| **Health data standards** | OMOP CDM, HL7 FHIR R4, MIMIC-IV, DHS surveys, ClinicalTrials.gov API |
-| **Epidemiology & statistics** | Causal inference (target trial emulation, IPTW, AIPW), survival analysis, Bayesian hierarchical models (PyMC), spatial epidemiology, outbreak detection |
-| **Machine learning & NLP** | scikit-learn, LightGBM, clinical NLP (NER, BERT), retrieval (FAISS, sentence-transformers) |
-| **Engineering** | Reproducible pipelines with checksum-pinned data, pytest, Docker, Streamlit |
+---
 
-## How I work
+### Global Public Health & Spatial Epidemiology Repositories
 
-- **Real data, no placeholder numbers:** every result comes from an end-to-end run on public datasets.
-- **Leakage-aware design:** temporal and patient-level leakage are prevented and tested for.
-- **Reproducible:** pinned data and dependencies, automated tests and Docker for every project.
-- **Honest reporting:** limitations, small samples and negative results are stated plainly.
+| Repository | Focus Area | Core Methodology & Engineering |
+| :--- | :--- | :--- |
+| **[Nigeria Bayesian Spatial Epidemiology](https://github.com/NellyRo/nigeria-bayesian-spatial-epi)** | Subnational Disease Mapping · Policy | Queen contiguity across 37 Admin-1 units, Moran's I & LISA hotspots, PyMC BYM2 hierarchical spatial smoothing, exceedance probabilities, interactive Streamlit prioritisation dashboard |
+| **[Nigeria Outbreak Surveillance ML](https://github.com/NellyRo/nigeria-epidemic-surveillance-ml)** | Infectious Disease Early Warning | WHO GHO and HDX surveillance data, seasonal harmonic features, Farrington-style quasi-Poisson thresholds vs gradient-boosted forecasting, temporal validation |
 
-## Contact
+---
 
-📧 [nellyrolandeke@gmail.com](mailto:nellyrolandeke@gmail.com)
+### Engineering & Reproducibility Standards
+
+Every repository in this portfolio is structured for auditability and reproducibility:
+
+- **Leakage-aware design:** patient-level (`subject_id`) and chronological train/validation splits where relevant, enforced with automated `pytest` assertions.
+- **Reproducible environments:** pinned dependencies, SHA-256 verification of upstream datasets, and end-to-end `Dockerfile` execution.
+- **Interpretable, honest results:** covariate balance diagnostics (Love plots), calibration metrics and uncertainty quantification alongside predictive performance, with limitations stated plainly.
+
+---
+
+### Connect
+
+- **Email:** [nellyrolandeke@gmail.com](mailto:nellyrolandeke@gmail.com)
