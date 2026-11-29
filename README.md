@@ -1,7 +1,7 @@
 # Nelly Eke Okoroafo
 
-**MSc Epidemiologist & Healthcare Data Scientist**
-Python · R · SQL · OMOP CDM · HL7 FHIR · Clinical NLP · Causal Inference · Bayesian Spatial Modeling
+**An Epidemiologist & Healthcare Data Scientist**
+Skilled in Python · R · SQL · OMOP CDM · HL7 FHIR · Clinical NLP · Causal Inference · Bayesian Spatial Modeling
 
 I build reproducible, tested health-data pipelines on real public datasets, from EHR risk models and clinical NLP to causal inference and Bayesian spatial epidemiology. I report results honestly, including their limits.
 
