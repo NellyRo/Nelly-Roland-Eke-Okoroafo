@@ -32,3 +32,7 @@ I build reproducible, tested health-data pipelines on real public datasets, from
 - **Leakage-aware design:** temporal and patient-level leakage are prevented and tested for.
 - **Reproducible:** pinned data and dependencies, automated tests and Docker for every project.
 - **Honest reporting:** limitations, small samples and negative results are stated plainly.
+
+## Contact
+
+📧 [nellyrolandeke@gmail.com](mailto:nellyrolandeke@gmail.com)
