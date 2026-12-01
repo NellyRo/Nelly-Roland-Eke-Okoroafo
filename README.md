@@ -8,7 +8,7 @@ MSc Epidemiologist specialising in **Real-World Evidence (RWE)**, **Clinical AI 
 
 - **Location:** Lagos, Nigeria (UTC+1, with working-hour overlap with UK/EU and US East Coast mornings)
 - **Core stack:** Python (`PyTorch`, `Hugging Face`, `LightGBM`, `PyMC`, `lifelines`, `GeoPandas`, `Streamlit`) · R (`tidyverse`, `survival`, `survey`) · SQL (`DuckDB`) · Docker · Git
-- **Clinical & health standards:** OMOP CDM · HL7 FHIR R4 · ICD-10 · SNOMED CT · RxNorm · MedDRA · Target Trial Emulation (TARGET)
+- **Clinical & health standards:** OMOP CDM · HL7 FHIR R4 · ICD-10 · SNOMED CT · RxNorm · LOINC · MedDRA · Target Trial Emulation (TARGET)
 
 ---
 
@@ -18,6 +18,7 @@ MSc Epidemiologist specialising in **Real-World Evidence (RWE)**, **Clinical AI 
 | :--- | :--- | :--- |
 | **[Clinical NLP on HL7 FHIR Records](https://github.com/NellyRo/synthea-fhir-clinical-nlp)** | HL7 FHIR R4 · Unstructured Notes | Base64 `DocumentReference` parsing, biomedical NER extraction, TF-IDF vs `Bio_ClinicalBERT` phenotype classification with diagnosis masking, SHA-256 data pinning |
 | **[Target Trial Emulation on OMOP](https://github.com/NellyRo/omop-target-trial-emulation)** | OMOP CDM · Pharmacoepidemiology | Time-zero (`t0`) alignment to prevent immortal-time bias, new-user design, stabilised IPTW and overlap weights, doubly robust (AIPW) ATE, weighted Kaplan-Meier/Cox models, E-value sensitivity analysis |
+| **[Synthea to OMOP CDM ETL](https://github.com/NellyRo/synthea-omop-etl)** | OMOP CDM v5.4 · RxNorm · LOINC · Data Engineering | SQL (DuckDB) ETL of raw Synthea EHR data into 14 CDM tables, RxNorm/CVX/LOINC/UCUM vocabulary mapping, OHDSI drug-era algorithm, 103 DQD-style data-quality checks, licence guard keeping SNOMED CT out |
 | **[Drug Safety Signal Detection in FDA FAERS](https://github.com/NellyRo/faers-drug-safety-signals)** | Pharmacovigilance · FAERS · RxNorm · MedDRA | SQL (DuckDB) case deduplication and RxNorm normalisation of 2.9M deduplicated FDA adverse-event cases, PRR/ROR/BCPNN/EBGM (MGPS validated against openEBGM), benchmark on the OMOP reference set, GLP-1 receptor agonist case study |
 | **[First-24-Hour ICU Risk Models](https://github.com/NellyRo/clinical-ehr-risk-model)** | Critical Care EHR · ICD-10 | Leakage-free 24h cohort engineering, informative clinical missingness indicators, LightGBM vs logistic regression, patient-grouped CV, PR-AUC & Brier calibration |
 | **[Clinical Trial Matching with Eligibility Guardrails](https://github.com/NellyRo/clinical-trial-rag-matcher)** | Clinical Trials · Retrieval-Augmented Matching | Dense retrieval (MiniLM, S-PubMedBert, FAISS) combined with deterministic eligibility guardrails (age, sex, negated exclusion criteria, lab thresholds), evaluated on 30 hand-annotated pairs |
