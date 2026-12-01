@@ -4,6 +4,8 @@
 
 MSc Epidemiologist specialising in **Real-World Evidence (RWE)**, **Clinical AI & NLP**, **Causal Inference**, **Pharmacovigilance** and **Spatial Epidemiology**. I build reproducible, containerised analytical pipelines that bring clinical domain expertise together with modern machine learning and healthcare data standards (**OMOP CDM**, **HL7 FHIR**).
 
+🌐 **Portfolio:** [nellyro.github.io](https://nellyro.github.io): case studies of every project below.
+
 - **Location:** Lagos, Nigeria (UTC+1, with working-hour overlap with UK/EU and US East Coast mornings)
 - **Core stack:** Python (`PyTorch`, `Hugging Face`, `LightGBM`, `PyMC`, `lifelines`, `GeoPandas`, `Streamlit`) · R (`tidyverse`, `survival`, `survey`) · SQL (`DuckDB`) · Docker · Git
 - **Clinical & health standards:** OMOP CDM · HL7 FHIR R4 · ICD-10 · SNOMED CT · RxNorm · MedDRA · Target Trial Emulation (TARGET)
@@ -44,4 +46,5 @@ Every repository in this portfolio is structured for auditability and reproducib
 
 ### Connect
 
+- **Portfolio:** [nellyro.github.io](https://nellyro.github.io)
 - **Email:** [nellyrolandeke@gmail.com](mailto:nellyrolandeke@gmail.com)
