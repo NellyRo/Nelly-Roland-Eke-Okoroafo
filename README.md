@@ -1,6 +1,6 @@
 # Hi, I'm Nelly Eke Okoroafo 👋
 
-### Quantitative Epidemiologist and Healthcare Data Scientist
+### Epidemiologist & Health Data Scientist
 
 MSc Epidemiologist specialising in **Real-World Evidence (RWE)**, **Clinical AI & NLP**, **Causal Inference**, **Pharmacovigilance** and **Spatial Epidemiology**. I build reproducible, containerised analytical pipelines that bring clinical domain expertise together with modern machine learning and healthcare data standards (**OMOP CDM**, **HL7 FHIR**).
 
