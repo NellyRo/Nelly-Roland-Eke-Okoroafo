@@ -16,11 +16,11 @@ MSc Epidemiologist specialising in **Real-World Evidence (RWE)**, **Clinical AI 
 
 | Repository | Domain & Standards | Core Methodology & Engineering |
 | :--- | :--- | :--- |
-| **[Synthea HL7 FHIR Clinical NLP](https://github.com/NellyRo/synthea-fhir-clinical-nlp)** | HL7 FHIR R4 · Unstructured Notes | Base64 `DocumentReference` parsing, biomedical NER extraction, TF-IDF vs `Bio_ClinicalBERT` phenotype classification with diagnosis masking, SHA-256 data pinning |
-| **[OMOP Target Trial Emulation](https://github.com/NellyRo/omop-target-trial-emulation)** | OMOP CDM · Pharmacoepidemiology | Time-zero (`t0`) alignment to prevent immortal-time bias, new-user design, stabilised IPTW and overlap weights, doubly robust (AIPW) ATE, weighted Kaplan-Meier/Cox models, E-value sensitivity analysis |
-| **[FAERS Drug Safety Signal Detection](https://github.com/NellyRo/faers-drug-safety-signals)** | Pharmacovigilance · FAERS · RxNorm · MedDRA | SQL (DuckDB) case deduplication and RxNorm normalisation of 2.9M deduplicated FDA adverse-event cases, PRR/ROR/BCPNN/EBGM (MGPS validated against openEBGM), benchmark on the OMOP reference set, GLP-1 receptor agonist case study |
-| **[MIMIC-IV ICU Risk Stratification](https://github.com/NellyRo/clinical-ehr-risk-model)** | Critical Care EHR · ICD-10 | Leakage-free 24h cohort engineering, informative clinical missingness indicators, LightGBM vs logistic regression, patient-grouped CV, PR-AUC & Brier calibration |
-| **[ClinicalTrials.gov RAG Matcher](https://github.com/NellyRo/clinical-trial-rag-matcher)** | Clinical Trials · Retrieval-Augmented Matching | Dense biomedical retrieval (FAISS) combined with deterministic inclusion/exclusion guardrails (age, sex, negated criteria), annotated benchmark |
+| **[Clinical NLP on HL7 FHIR Records](https://github.com/NellyRo/synthea-fhir-clinical-nlp)** | HL7 FHIR R4 · Unstructured Notes | Base64 `DocumentReference` parsing, biomedical NER extraction, TF-IDF vs `Bio_ClinicalBERT` phenotype classification with diagnosis masking, SHA-256 data pinning |
+| **[Target Trial Emulation on OMOP](https://github.com/NellyRo/omop-target-trial-emulation)** | OMOP CDM · Pharmacoepidemiology | Time-zero (`t0`) alignment to prevent immortal-time bias, new-user design, stabilised IPTW and overlap weights, doubly robust (AIPW) ATE, weighted Kaplan-Meier/Cox models, E-value sensitivity analysis |
+| **[Drug Safety Signal Detection in FDA FAERS](https://github.com/NellyRo/faers-drug-safety-signals)** | Pharmacovigilance · FAERS · RxNorm · MedDRA | SQL (DuckDB) case deduplication and RxNorm normalisation of 2.9M deduplicated FDA adverse-event cases, PRR/ROR/BCPNN/EBGM (MGPS validated against openEBGM), benchmark on the OMOP reference set, GLP-1 receptor agonist case study |
+| **[First-24-Hour ICU Risk Models](https://github.com/NellyRo/clinical-ehr-risk-model)** | Critical Care EHR · ICD-10 | Leakage-free 24h cohort engineering, informative clinical missingness indicators, LightGBM vs logistic regression, patient-grouped CV, PR-AUC & Brier calibration |
+| **[Clinical Trial Matching with Eligibility Guardrails](https://github.com/NellyRo/clinical-trial-rag-matcher)** | Clinical Trials · Retrieval-Augmented Matching | Dense retrieval (MiniLM, S-PubMedBert, FAISS) combined with deterministic eligibility guardrails (age, sex, negated exclusion criteria, lab thresholds), evaluated on 30 hand-annotated pairs |
 
 ---
 
@@ -28,9 +28,9 @@ MSc Epidemiologist specialising in **Real-World Evidence (RWE)**, **Clinical AI 
 
 | Repository | Focus Area | Core Methodology & Engineering |
 | :--- | :--- | :--- |
-| **[NHANES Diabetes & Mortality Survival Analysis](https://github.com/NellyRo/nhanes-diabetes-mortality-survival)** | Chronic Disease Epidemiology · SQL + R | Cohort built in SQL (DuckDB) from 10 NHANES cycles linked to death records, survey-weighted Cox models (`survey`, `survival`), competing risks (Aalen-Johansen, Fine-Gray), HbA1c splines, sensitivity analyses, `testthat` and `renv` |
-| **[Nigeria Bayesian Spatial Epidemiology](https://github.com/NellyRo/nigeria-bayesian-spatial-epi)** | Subnational Disease Mapping · Policy | Queen contiguity across 37 Admin-1 units, Moran's I & LISA hotspots, PyMC BYM2 hierarchical spatial smoothing, exceedance probabilities, interactive Streamlit prioritisation dashboard |
-| **[Nigeria Outbreak Surveillance ML](https://github.com/NellyRo/nigeria-epidemic-surveillance-ml)** | Infectious Disease Early Warning | WHO GHO and HDX surveillance data, seasonal harmonic features, Farrington-style quasi-Poisson thresholds vs gradient-boosted forecasting, temporal validation |
+| **[Diabetes, Prediabetes and Mortality (NHANES)](https://github.com/NellyRo/nhanes-diabetes-mortality-survival)** | Chronic Disease Epidemiology · SQL + R | Cohort built in SQL (DuckDB) from 10 NHANES cycles linked to death records, survey-weighted Cox models (`survey`, `survival`), competing risks (Aalen-Johansen, Fine-Gray), HbA1c splines, sensitivity analyses, `testthat` and `renv` |
+| **[Bayesian Small-Area Health Mapping for Nigeria](https://github.com/NellyRo/nigeria-bayesian-spatial-epi)** | Subnational Disease Mapping · Policy | Queen contiguity across 37 Admin-1 units, Moran's I & LISA hotspots, PyMC BYM2 hierarchical spatial smoothing, exceedance probabilities, interactive Streamlit prioritisation dashboard |
+| **[Cholera Outbreak Detection and Forecasting in Nigeria](https://github.com/NellyRo/nigeria-epidemic-surveillance-ml)** | Infectious Disease Early Warning | WHO GHO and HDX surveillance data, seasonal harmonic features, Farrington-flexible quasi-Poisson thresholds vs Ridge and gradient-boosting forecasters, temporal validation, simulated outbreaks |
 
 ---
 
